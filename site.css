@@ -1,0 +1,22 @@
+@font-face {
+    font-family: "raustilaregular";
+    src: url(fonts/raustila-Regular.ttf);
+}
+body{
+    background-color: #b67e51;
+}
+
+h1{
+    font-family: "raustilaregular";
+    color: lab(18.39% -21.94 21.56);
+    text-align: center;
+}
+
+h2, h3, h4 {
+    color: #005000;
+    text-align: center;
+    
+}
+img{
+    width: 15%;
+}
