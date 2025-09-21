@@ -2,8 +2,19 @@
     font-family: "raustilaregular";
     src: url(fonts/raustila-Regular.ttf);
 }
-body{
+html, body{
+
     background-color: #b67e51;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+p{
+    padding: 10;
+   text-align: center;
+
+
 }
 
 h1{
@@ -17,6 +28,20 @@ h2, h3, h4 {
     text-align: center;
     
 }
-img{
-    width: 15%;
+
+#flores {
+    width: 10%;
+
+}
+
+#libros{
+
+  width: 99.2vw;
+  object-position: center;
+  padding: 0;
+}
+
+.list{
+    text-align: center;
+
 }
