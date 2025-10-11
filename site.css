@@ -11,6 +11,7 @@ html, body{
 }
 
 p{
+    list-style-position: inside;
     padding: 10;
    text-align: center;
 
@@ -42,6 +43,7 @@ h2, h3, h4 {
 }
 
 .list{
+    list-style-position: inside;
     text-align: center;
 
 }
